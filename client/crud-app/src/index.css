@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --color-p1: #25343f;
+  --color-p2: #bfc9d1;
+  --color-s1: #eaefef;
+  --color-s2: #ff9b51;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-p2;
+  }
+}
+
+@layer utilities {
+  /* Start of Typography */
+  .h1 {
+    @apply text-[16px] leading-[26px] font-bold text-white md:text-[34px] md:leading-[38px] md:font-medium lg:text-[45px] leading-[50px] font-bold;
+  }
+  /* End of Typography */
+  /* Start of Common */
+  .container {
+    @apply mx-auto my-4 lg:my-6 xl:my-8;
+  }
+  .main-container {
+    @apply flex flex-col items-center justify-center gap-4 py-6 px-4 mt-[64px] mx-4 lg:py-12 lg:mt-[90px];
+  }
+  .button {
+    @apply text-[16px] leading-[26px] font-normal rounded-[6px] text-white border border-white px-4 py-2 cursor-pointer;
+  }
+  .btn-secondary {
+    @apply text-[16px] leading-[26px] font-normal;
+  }
+  .input-field {
+    @apply flex flex-col gap-2;
+  }
+  .th,
+  .td {
+    @apply border border-[#b6bbbb] p-2;
+  }
+  .input-type {
+    @apply px-2 py-2 text-[16px] leading-[26px] font-normal outline-none border border-[#b0b1b1] rounded-[4px] mb-3;
+  }
+  /* End of Common */
+}
